@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme._24RP01094" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/print_cyan</item>
+        <item name="colorOnPrimary">@color/paper_surface</item>
+        <item name="colorPrimaryContainer">@color/print_cyan_soft</item>
+        <item name="colorOnPrimaryContainer">@color/print_cyan_dark</item>
+        <item name="colorSecondary">@color/ink_navy</item>
+        <item name="colorOnSecondary">@color/paper_surface</item>
+        <item name="android:colorBackground">@color/paper_cream</item>
+        <item name="colorSurface">@color/paper_surface</item>
+        <item name="colorOnSurface">@color/ink_navy</item>
+        <item name="colorOutline">@color/border_hairline</item>
+        <item name="android:statusBarColor">@color/paper_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme._24RP01094" parent="Base.Theme._24RP01094" />
+</resources>

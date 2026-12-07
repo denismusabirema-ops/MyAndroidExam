@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">24RP01094 Print Centre</string>
+    <string name="brand_title">InkFlow Print Centre</string>
+    <string name="brand_subtitle">Campus Printing &amp; Job Tracking · 24RP01094</string>
+    <string name="login_heading">Sign in to continue</string>
+    <string name="login_caption">One portal for Staff Requesters and Print Operators</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="sign_in_btn">Sign In</string>
+    <string name="logout_btn">Sign Out</string>
+    <string name="refresh_btn">Refresh</string>
+    <string name="retry_btn">Retry Connection</string>
+    <string name="role_requester_label">Staff Requester</string>
+    <string name="role_operator_label">Print Operator</string>
+    <string name="server_unreachable_title">Server Connection Unavailable</string>
+</resources>

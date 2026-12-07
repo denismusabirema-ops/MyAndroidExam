@@ -1,0 +1,16 @@
+# Campus Print Centre (24RP01094) - Test Credentials & Hosted API Details
+
+Hosted API Base URL (update after deploying backend/ to your domain or subdomain):
+https://printcentre24rp01094.atwebpages.com/api/
+
+Preconfigured Account 1 - Staff Requester:
+Full Name: Alice Uwimana
+Role: staff_requester
+Username: requester1
+Password: Req2026Pass
+
+Preconfigured Account 2 - Print Operator:
+Full Name: Jean Bosco Mugisha
+Role: print_operator
+Username: operator1
+Password: Op2026Pass
